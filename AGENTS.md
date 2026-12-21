@@ -10,3 +10,5 @@ Use docs/roadmap.md as the consolidated delivery sequence and docs/m0-backlog.md
 Follow docs/hardware-policy.md. Do not add legacy-only backends or compatibility shims without evidence and owner approval. Preserve capability detection, accessibility and graceful degradation on supported modern devices.
 
 Technology Forward is a foundational owner-approved pillar, not an optional optimization. Evaluate technologies against expected delivery and maintenance horizons, not only today's installed base. Distinguish modern low-end from legacy; do not exclude affordable contemporary devices merely for limited compute. Prefer demonstrated benefits over novelty; record maturity, migration and maintenance tradeoffs. Do not freeze M0 candidates as permanent requirements.
+
+Follow docs/technology-convergence.md: share contracts first, extract only after compatible concrete uses and rights review; never add speculative external dependencies or disclose private research.

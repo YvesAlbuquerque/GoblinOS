@@ -99,3 +99,5 @@ See [M0 research backlog](m0-backlog.md). Later milestones should be decomposed 
 M0 must establish a dated minimum-support matrix, representative modern low-end/mainstream/high-end device tiers, expected delivery horizon and modern API baseline; no legacy-only backend commitment. M1 implements capability detection and explicit unsupported-feature behavior. M2–M5 validate modern integrated/discrete GPU and resource tiers; M7 validates contemporary mobile/TV devices and lifecycle. M6 release notes declare tested versions and exclusions. M8 remains optional. See [hardware policy](hardware-policy.md).
 
 Reassess technology baselines at M1 architecture decisions, M6 alpha and each M7 platform release; validate modern low-end separately from legacy exclusions. No milestone dates or future hardware assumptions are implied.
+
+M0 includes cross-project technology convergence research (R15); evidence informs M0 decision synthesis without requiring speculative external technology or delaying independent shell delivery.

@@ -42,3 +42,5 @@ AI-native is a foundational design requirement, not a late chatbot feature. See 
 Mobile (Android/iOS and tablets) and TV are explicit architectural targets alongside desktop and web. See [platform strategy](docs/platforms.md).
 
 Modern-hardware-first: target contemporary and future devices; low overhead preserves resources for creation, gaming and AI rather than promising legacy compatibility. See [hardware and compatibility policy](docs/hardware-policy.md).
+
+Cross-project technology reuse is an accepted research direction; see [technology convergence](docs/technology-convergence.md). No mandatory external product dependency.

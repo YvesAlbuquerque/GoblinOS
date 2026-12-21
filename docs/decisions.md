@@ -12,3 +12,5 @@ ADR template: context; options; evidence (pinned versions and measured results);
 2026-12-21 owner refinement (Accepted direction): target contemporary and future devices, not very old hardware or technology; legacy compatibility is not a priority. Proposed modern OS/API/64-bit baseline and explicit support matrix; exact minimum versions, device tiers and exceptions pending M0 validation and owner approval.
 
 2026-12-21 owner confirmation (Accepted direction): Technology Forward is a foundational pillar. GoblinOS is intended as a future-facing solution over a long development horizon; use the best technology for its goals without being constrained by obsolete technology. Contemporary low-end, mainstream and high-end are in scope. Exact baseline, APIs and delivery timing remain pending evidence. Pillar name is a documentation label.
+
+2026-12-21 (Accepted direction): investigate cross-project technology convergence, sharing contracts first and extracting implementation only after compatible concrete uses and rights review. No mandatory external runtime or speculative dependency. See technology-convergence.md.

@@ -23,3 +23,5 @@ Proposed tasks; no GitHub issues or research execution implied. P0 blocks archit
 R01–R04: compare current OS/API support and maintenance costs; exclude legacy-only requirements unless justified. R05/R08: test contemporary representative hardware tiers, including integrated graphics and mixed displays. R06: assess optional CPU/GPU/NPU acceleration. R09: audit dependencies that impose legacy backends. R14: require dated support matrix, minimum OS/API/architecture proposals, optional feature tiers, exclusions and owner approval. No exact minimum versions selected yet.
 
 Technology Forward acceptance evidence: R03/R04/R08/R09/R14 must distinguish contemporary low-end from obsolete platforms, assess candidate maturity and expected delivery horizon, quantify legacy-only burden where feasible, and propose baseline plus optional tiers and reassessment triggers. No fixed generation cutoff without evidence.
+
+| R15 | P1 | Cross-project technology convergence | Compare concrete shell needs, compatible reuse candidates, interfaces, alternatives, measured benefit, ownership, rights and exclusions; no speculative dependencies. Feed R14 where relevant. |
