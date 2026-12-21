@@ -25,3 +25,6 @@ R01–R04: compare current OS/API support and maintenance costs; exclude legacy-
 Technology Forward acceptance evidence: R03/R04/R08/R09/R14 must distinguish contemporary low-end from obsolete platforms, assess candidate maturity and expected delivery horizon, quantify legacy-only burden where feasible, and propose baseline plus optional tiers and reassessment triggers. No fixed generation cutoff without evidence.
 
 | R15 | P1 | Cross-project technology convergence | Compare concrete shell needs, compatible reuse candidates, interfaces, alternatives, measured benefit, ownership, rights and exclusions; no speculative dependencies. Feed R14 where relevant. |
+
+## R15 scope refinement
+Owner-approved direction (2026-12-21): compare concrete shell requirements with existing 2D/3D creative workflows and reusable application foundations, including canvas, viewport, comparison, inspector, timeline, media, GPU compute and semantic operations. Investigate interoperability and independently versioned modules; no forced stack, mass refactor or private dependency. Require two compatible concrete uses and rights clearance before extraction. Preserve specialist ownership and existing validation gates. R15 remains P1 research, not implementation.
