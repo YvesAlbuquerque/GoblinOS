@@ -4,3 +4,5 @@ Proposed: Rust-first, native-first, process split, platform contracts, M0–M8 r
 ADR template: context; options; evidence (pinned versions and measured results); decision/status; consequences; rollback; owner approval where required.
 
 2026-12-21 owner refinement (Accepted direction): AI-native shell from inception, not AI added as an afterthought. Optional inference does not mean optional architectural support. Proposed: semantic interaction layer, capability registry, context broker, agent gateway, model routing, workflows, approval journal, early mock-agent validation and real optional provider at alpha. Specific protocols/providers remain pending.
+
+2026-12-21 owner refinement (Accepted direction): mobile and TV are explicit platform adapter targets. Specific OS coverage, native versus web implementation, release order and parity remain proposed/pending validation.

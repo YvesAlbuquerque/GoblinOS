@@ -5,3 +5,5 @@ Preview: progressive cancellable decoding, bounded caches, image PNG/JPEG/WebP; 
 Gaming: suspend optional work, no invasive hooks, measure actual frame-time impact. AI optional; deterministic commands first, permissions and approvals. Remote companion synchronizes state rather than requiring video streaming. No private dependencies. Native shell replacement optional and reversible; no kernel/distribution/compositor from scratch initially.
 
 Owner refinement: GoblinOS is designed for human–AI collaboration from inception. AI-native contracts are foundational even when inference is disabled. Support authorized machine-readable state, capability discovery, typed commands, events, structured results, multimodal context and optional specialist models. No mandatory always-on inference.
+
+Accepted direction: include mobile and TV platform adapters. Support touch, remote/D-pad, gamepad, voice, responsive layouts, device pairing and capability-aware cross-device commands. Native shell replacement is not assumed on restricted platforms.

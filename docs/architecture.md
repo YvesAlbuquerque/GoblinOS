@@ -17,3 +17,6 @@ Cargo workspace apps/daemon,shell,worker,ctl; crates/core,protocol,platform,plat
 
 ## AI-native foundation refinement
 Semantic interaction is cross-cutting: human UI, CLI, automation and agents use shared capability contracts and governed commands. Capability registry, context broker, agent gateway, model routing, workflow composition, semantic search, approval and activity journal are candidate responsibilities, not mandatory processes. See [AI-native architecture](ai-native.md). M1 must establish minimal machine-facing contracts; M7 expands intelligence rather than retrofitting them.
+
+## Mobile and TV adapters
+Extend platform abstraction to Android, iOS/iPadOS and TV families (Android/Google TV, tvOS, Tizen, webOS candidates). Separate device class, OS capabilities and presentation/input profiles. Shared semantic contracts, local rendering and authenticated remote capabilities; no assumption of desktop-equivalent privileges. See [platform strategy](platforms.md).
