@@ -9,3 +9,5 @@ Rust core; Slint DSL vs Iced vs Qt Quick vs Tauri/Svelte (compare same native su
 - AI: whisper.cpp, sherpa-onnx, Silero VAD, openWakeWord, Piper, llama.cpp, Ollama, MCP, optional external agent/workflow providers.
 ## Research gates
 For each candidate record upstream URL, pinned commit/version, SPDX and transitive licenses, supported OS, architecture, integration strategy, build/runtime costs, benchmark results, security and replacement path. Private reusable modules may be considered only after explicit publication clearance; public build must never depend on them. MIT/Apache-2.0 candidate, not selected. GPL/LGPL, codecs, assets and trademark need separate review.
+
+AI-native research: evaluate MCP as optional adapter over internal typed contracts, not as mandatory core transport; JSON Schema, local/remote provider adapters, embeddings/vector search only after measured need, vision/audio/OCR specialists, model routing and deterministic fallback. Evaluate interoperability with existing agent systems without requiring private services. No model or protocol selected.

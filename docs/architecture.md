@@ -14,3 +14,6 @@ Declarative widgets, data providers, scripted typed actions, preview workers, na
 Input -> deterministic or optional AI intent resolution -> typed command router -> validation/permission/confirmation -> local action/plugin/remote provider. No privileged AI bypass. Optional local STT/TTS/LLM and provider-neutral adapters. No mandatory network or private services.
 ## Target layout (not scaffolded)
 Cargo workspace apps/daemon,shell,worker,ctl; crates/core,protocol,platform,platform-windows,platform-linux,display,render,preview,media,widgets,plugin-sdk,config,search as justified; extensions/, themes/, tests/fixtures, benchmarks/, docs/, tools/xtask, optional web app. Do not create empty crates. Shared UI contracts do not imply identical native/web implementation.
+
+## AI-native foundation refinement
+Semantic interaction is cross-cutting: human UI, CLI, automation and agents use shared capability contracts and governed commands. Capability registry, context broker, agent gateway, model routing, workflow composition, semantic search, approval and activity journal are candidate responsibilities, not mandatory processes. See [AI-native architecture](ai-native.md). M1 must establish minimal machine-facing contracts; M7 expands intelligence rather than retrofitting them.

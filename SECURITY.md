@@ -1,2 +1,4 @@
 # Security
 No supported release yet. Do not publish exploit details or secrets in public issues; request a private reporting channel from the maintainer without including sensitive details. Threat model: untrusted media, plugins, local IPC, remote commands, credentials, updates and shell recovery. Least privilege, authenticated IPC, bounded parsing, process isolation (not automatically a sandbox), explicit consent for sensitive actions, no arbitrary AI command execution, no game injection. Test shell replacement only in disposable sessions/VMs with rollback. Private reporting channel and release policy pending.
+
+AI threat model: prompt injection via files, websites, widgets and tool results; unauthorized context disclosure, confused deputy, remote identity, replay and stale state. Treat content as data, scope grants per actor/action/resource, confirm sensitive actions, redact audit logs, provide revocation and cancellation. No ambient screen/mic capture by default.

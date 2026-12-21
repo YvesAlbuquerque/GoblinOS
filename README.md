@@ -21,3 +21,5 @@ Owner-approved concept and public repository; research and architecture planning
 - [Security](SECURITY.md)
 
 The core must work offline without private repositories, AI providers or commercial services. Native shell replacement is optional and must be reversible. Do not install experimental shell replacements on a daily-driver machine.
+
+AI-native is a foundational design requirement, not a late chatbot feature. See [AI-native architecture](docs/ai-native.md).
