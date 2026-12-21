@@ -6,3 +6,5 @@ ADR template: context; options; evidence (pinned versions and measured results);
 2026-12-21 owner refinement (Accepted direction): AI-native shell from inception, not AI added as an afterthought. Optional inference does not mean optional architectural support. Proposed: semantic interaction layer, capability registry, context broker, agent gateway, model routing, workflows, approval journal, early mock-agent validation and real optional provider at alpha. Specific protocols/providers remain pending.
 
 2026-12-21 owner refinement (Accepted direction): mobile and TV are explicit platform adapter targets. Specific OS coverage, native versus web implementation, release order and parity remain proposed/pending validation.
+
+2026-12-21 roadmap consolidation (Proposed): retain M0–M6 and optional M8, split M7 into distributed/web (A), mobile/tablet (B), TV (C), advanced AI (D). Desktop-first delivery priority remains proposed; no dates, SDKs or milestone completion claimed.

@@ -1,16 +1,96 @@
-# Roadmap (proposed)
-M0 Research: audit Windows/Linux shells, compare UI frameworks on identical workload, license audit, native surface and multi-monitor spikes, baseline performance, reuse review, threat model. Gate: evidence-backed stack ADRs, known risks, owner approval.
-M1 Native foundation: minimal workspace, daemon lifecycle, authenticated IPC, typed commands, config, logging, CLI, platform detection, CI. Gate: runnable minimal Windows and Linux reference without shell replacement.
-M2 Multi-display/UI: desktop, dock, palette, tokens, widgets, profiles, hot-plug, render-on-demand. Gate: independent two-screen mixed-DPI test and measured resources.
-M3 Universal preview: image/audio/GLB/text, handler API, bounded thumbnail cache, cancellation, cross-display routing. Gate: rapid asset navigation without UI blocking, malformed input recovery.
-M4 Extensibility: widget manager/layout editor, manifests, permissions, themes, profile export, SDK/examples. Gate: external contributor installs widget without modifying core.
-M5 Gaming/performance: resource policies, hardware monitoring, basic game library, gamepad, profiling/soak. Gate: reproducible A/B gaming and creator workloads.
-M6 Public alpha: installers, docs, release notes, rollback/uninstall, feedback. Gate: install/use/remove without private dependencies or desktop damage. Repository public from M0.
-M7 AI/distributed: optional voice/providers, remote authentication, sync, web, remote displays. Gate: authorized cross-device actions and offline baseline.
-M8 Native shell replacement: reversible Windows integration and supported Linux session. Gate: VM login/logout/suspend/recovery/rollback tests. Optional, not prerequisite for project value.
-MVP candidate M1-M5: native core, Windows/Linux reference, multi-monitor, Polite Goblin skin, widgets, dock, launcher, profiles, image/3D/audio, hardware monitor, gaming mode, basic SDK. Full AI, web, marketplace and full replacement later. First vertical slice: two displays, dock, widget, launcher, image/GLB/audio preview; dogfood before expansion.
+# GoblinOS development roadmap
 
-## AI-native refinement (supersedes AI deferral above)
-M0: investigate MCP and alternatives, semantic contracts, threat model and resource policy. M1: minimal registry, typed commands, authorized state, events and structured results, tested with a mock agent. M2: expose display/widget capabilities. M3: structured preview metadata. M4: extension discovery and AI-assisted declarative configuration. M5: inference resource policies and gaming suspension. M6: proposed alpha gate includes one real optional provider integration with evidence and offline fallback. M7: advanced voice, multimodal search, agents and distributed experience. M8 unchanged. AI-ready foundation is mandatory; full AI runtime is not.
+Status: Proposed delivery plan; project Documented. No milestone is claimed complete. Owner-approved direction: AI-native, performance-first, configurable, extensible, multi-monitor, desktop/mobile/TV architecture, creator/gamer focus. Windows/Linux desktop MVP first is a proposed delivery priority, not a restriction on architecture. No calendar commitments.
 
-Platform expansion refinement: M0 research mobile/TV constraints and UI portability; M1 contracts model device classes and unavailable capabilities; M2 layout/input contracts accommodate touch and D-pad; M7 proposed mobile/tablet/TV companion vertical slices with pairing, remote commands and device-specific validation. Desktop MVP remains Windows/Linux; mobile/TV release scope pending owner review.
+## Delivery rules
+M0 is the next work. Dependencies are gates, not dates; parallel research is encouraged. AI contracts, platform portability, security, accessibility and performance are cross-cutting from M0. Every gate requires reproducible evidence and recorded limitations; no implementation status inferred from documentation. Do not create empty crates or select dependencies before evidence. Release and shell replacement require owner approval.
+
+## M0 — Research & decisions
+
+- Status: Planned (proposed sequencing; not started or verified).
+- Dependencies: None.
+- Deliverables: Audit shell/UI/media candidates and licenses; compare identical native UI workloads; investigate desktop/mobile/TV restrictions, semantic protocols, reuse and threat model; define benchmark fixtures.
+- Exit gate: Pinned evidence, comparative measurements, platform matrix, owner-approved stack/license ADRs.
+
+## M1 — AI-native foundation
+
+- Status: Planned (proposed sequencing; not started or verified).
+- Dependencies: M0.
+- Deliverables: Minimal workspace, lifecycle, authenticated IPC, config, CLI, capability registry, typed commands, scoped state/events, structured results, platform capability discovery and CI.
+- Exit gate: Windows/Linux reference builds; mock agent and CLI use same harmless command; denial, cancellation and offline tests pass.
+
+## M2 — Desktop & multi-display
+
+- Status: Planned (proposed sequencing; not started or verified).
+- Dependencies: M1.
+- Deliverables: Dock, launcher, widgets, Polite Goblin skin, independent surfaces, profiles, mixed DPI, hot-plug, render-on-demand; touch and D-pad layout contracts.
+- Exit gate: Two physical displays independently configurable; topology recovery, accessibility and resource measurements; agent can invoke authorized layout action.
+
+## M3 — Universal preview
+
+- Status: Planned (proposed sequencing; not started or verified).
+- Dependencies: M1; M2 for integrated UI.
+- Deliverables: Image, GLB/glTF, audio and text handlers; progressive decode, bounded cache, cancellation, worker recovery, structured metadata and cross-display routing.
+- Exit gate: Rapid selection without UI blocking; malformed input and memory recovery tests; audio continues according to policy; 3D counts checked against fixtures.
+
+## M4 — Widgets & extension SDK
+
+- Status: Planned (proposed sequencing; not started or verified).
+- Dependencies: M2; M3 handler contract.
+- Deliverables: Declarative widgets, layout editor, manifests, permissions, themes, profile export, SDK examples; AI-generated config validation.
+- Exit gate: Independent contributor installs widget without core change; invalid/unauthorized config rejected; extension failure contained.
+
+## M5 — Gaming & creator performance
+
+- Status: Planned (proposed sequencing; not started or verified).
+- Dependencies: M2–M4.
+- Deliverables: Hardware metrics, gamepad, game library integration, resource policy, inference suspension, profiling and dogfooding.
+- Exit gate: Reproducible baseline A/B gaming and creator workloads, agreed budgets, long-session and resource-release evidence.
+
+## M6 — Public desktop alpha
+
+- Status: Planned (proposed sequencing; not started or verified).
+- Dependencies: M1–M5.
+- Deliverables: Installers, uninstall/recovery, docs, feedback, one optional real AI provider vertical slice, offline fallback.
+- Exit gate: Clean install/use/remove on supported reference systems; real provider and disabled mode validated; owner approves release.
+
+## M7A — Distributed foundation & web
+
+- Status: Planned (proposed sequencing; not started or verified).
+- Dependencies: M1; release after M6 proposed.
+- Deliverables: Authenticated pairing, scoped remote commands, revocation, state sync, reconnect, web client.
+- Exit gate: Two devices exchange authorized state/actions; replay, stale state, revocation and disconnect tests; local operation unaffected.
+
+## M7B — Mobile & tablet
+
+- Status: Planned (proposed sequencing; not started or verified).
+- Dependencies: M7A.
+- Deliverables: Touch-first companion, assistant, approvals, widgets, asset previews, orientation/lifecycle; Android and iOS/iPadOS candidates.
+- Exit gate: Real-device validation per selected OS; battery/lifecycle, permissions and accessibility checks; unsupported actions explicit.
+
+## M7C — TV & living room
+
+- Status: Planned (proposed sequencing; not started or verified).
+- Dependencies: M7A.
+- Deliverables: Ten-foot UI, D-pad/gamepad, media, dashboards, gaming/streaming integrations where supported; Android/Google TV, tvOS, Tizen, webOS candidates.
+- Exit gate: Real TV/device validation per selected OS; focus navigation, media capability and resource tests.
+
+## M7D — Advanced AI & workflows
+
+- Status: Planned (proposed sequencing; not started or verified).
+- Dependencies: M6; M7A for remote features.
+- Deliverables: Voice, specialist models, multimodal search, contextual workflows, agent monitoring, optional provider integrations.
+- Exit gate: Measured quality/latency/cost; scoped context, prompt-injection and approval tests; deterministic fallback.
+
+## M8 — Optional native shell integration
+
+- Status: Planned (proposed sequencing; not started or verified).
+- Dependencies: M6; separate owner approval.
+- Deliverables: Reversible Windows shell integration and supported Linux session; no custom compositor by default.
+- Exit gate: Disposable VM login/logout/suspend/crash/rollback tests; explicit approval before real installation.
+
+## MVP and expansion boundaries
+Desktop MVP candidate M1–M5; M6 public alpha adds one optional real AI integration. M7A–D are independently scoped expansion tracks; mobile and TV are architectural requirements from M0, not mandatory desktop alpha deliverables. M8 optional. First vertical slice: two displays, dock, widget, launcher, image/GLB/audio preview and mock-agent command. No marketplace, kernel, distribution, full 3D editor or own compositor required.
+
+## Work breakdown
+See [M0 research backlog](m0-backlog.md). Later milestones should be decomposed after preceding evidence gates. Track implementation in issues/PRs when created; this document is the roadmap, not proof of execution.

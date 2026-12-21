@@ -20,3 +20,5 @@ Semantic interaction is cross-cutting: human UI, CLI, automation and agents use 
 
 ## Mobile and TV adapters
 Extend platform abstraction to Android, iOS/iPadOS and TV families (Android/Google TV, tvOS, Tizen, webOS candidates). Separate device class, OS capabilities and presentation/input profiles. Shared semantic contracts, local rendering and authenticated remote capabilities; no assumption of desktop-equivalent privileges. See [platform strategy](platforms.md).
+
+Delivery sequencing is consolidated in [roadmap](roadmap.md): shared device-aware and AI-native contracts in M1, desktop surfaces in M2, distributed foundation in M7A, mobile/tablet in M7B, TV in M7C, advanced AI in M7D. These are proposed delivery gates, not implemented modules.

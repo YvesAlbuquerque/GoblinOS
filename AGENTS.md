@@ -4,3 +4,5 @@ Read README, docs/decisions.md, requirements, architecture, roadmap and nearest 
 Every new capability must consider machine discovery, authorized observation, typed actions, events, structured results and deterministic alternatives. Do not defer these contracts to M7. Treat AI outputs and retrieved content as untrusted; never grant agents implicit privileges. See docs/ai-native.md.
 
 Platform contracts must account for mobile and TV from inception; do not assume desktop input, unrestricted OS access or permanent background execution. See docs/platforms.md.
+
+Use docs/roadmap.md as the consolidated delivery sequence and docs/m0-backlog.md for initial research tasks. M7A–D are separate distributed, mobile, TV and advanced AI tracks; do not defer foundational contracts. Record evidence before changing milestone status.
