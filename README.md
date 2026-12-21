@@ -4,6 +4,18 @@
 
 A Polite Goblin project: a proposed AI-native, performance-first, beautiful and extensible computing environment for gamers, game developers and digital creators. Desktop, mobile, tablet and TV are architectural targets, with web companion surfaces; Windows and Linux are the proposed first delivery targets. GoblinOS is not a kernel or a Linux distribution.
 
+## Foundational pillars
+
+- **Performance First:** preserve computing resources for the user's work and play.
+- **Technology Forward:** build for contemporary and future technology across low-end, mainstream and high-end devices; do not let obsolete technology constrain the architecture.
+- **AI-native:** human, agent and automation collaboration through governed capabilities.
+- **Creator and Gamer First:** instant asset access, gaming and multi-display workflows.
+- **Beautiful and Extensible:** configurable, accessible, skin-ready experiences.
+- **Multi-platform and Multi-device:** capability-aware desktop, mobile, tablet, TV and web.
+- **Human-controlled:** local-first, secure, reversible where feasible.
+
+See [Technology Forward policy](docs/hardware-policy.md).
+
 ## Status
 
 Owner-approved concept and public repository; research and architecture planning only. No runnable shell, supported platform, benchmark, release or integration is claimed. License selection is pending; public visibility alone does not grant an open-source license.

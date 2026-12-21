@@ -1,12 +1,15 @@
-# Modern hardware and compatibility policy
+# Technology Forward — foundational hardware and compatibility policy
 
-Accepted direction: contemporary and future devices, not very old hardware or technologies. Lightweight means low overhead for gaming, creation and AI, not a promise of legacy support.
+Accepted direction: build a solution of choice for the future, targeting contemporary and future devices across low-end, mainstream and high-end tiers. Technology Forward is a foundational pillar. The project has a long development horizon; obsolete technology must not dictate architecture or consume disproportionate maintenance effort. Lightweight means low overhead for gaming, creation and AI, not a promise of legacy support.
 
 ## Proposed baseline
 Windows 11 and future supported versions; current Linux Wayland sessions; recent Android, iOS/iPadOS and TV platforms; modern browsers. x86-64 and ARM64 candidates. D3D12, Vulkan, Metal and WebGPU candidates as appropriate. Dedicated X11, 32-bit, obsolete OS/browser and legacy graphics backend support are not priorities. Exact versions, API feature levels and exceptions remain pending M0 evidence and owner approval. Incidental compatibility is acceptable if it does not impose material cost.
 
 ## Capability tiers
-Modern does not mean high-end. Include contemporary integrated GPUs, mainstream mobile and constrained TVs. Detect features at runtime; distinguish baseline from optional HDR, VRR, ray tracing, advanced compute, NPU and other accelerators. No mandatory dedicated GPU/NPU or AI inference. Use CPU/GPU/NPU according to measured latency, energy and contention; preserve deterministic offline operation. Accessibility and graceful degradation remain requirements on supported devices.
+Modern does not mean high-end. Include affordable contemporary low-end devices, integrated GPUs, mainstream mobile and constrained TVs. Hardware generation/API support and compute capacity are independent axes. Detect features at runtime; distinguish baseline from optional HDR, VRR, ray tracing, advanced compute, NPU and other accelerators. No mandatory dedicated GPU/NPU or AI inference. Use CPU/GPU/NPU according to measured latency, energy and contention; preserve deterministic offline operation. Accessibility and graceful degradation remain requirements on supported devices.
 
 ## Lifecycle
 M0 records dated OS/API/architecture matrix, representative device fixtures, vendor support status, distribution constraints and explicit exclusions. Prefer maintained dependencies; avoid legacy-only shims without evidence and approval. Review baseline at release gates; publish tested versions and deprecation notices before dropping previously supported targets. No arbitrary annual cutoff or exact minimum hardware selected. No support or performance claim until validated on owning platform.
+
+## Technology selection doctrine
+Choose the best fit for product goals, not novelty or maximum backward compatibility. Evaluate maturity, measured benefit, portability, security, ecosystem trajectory, maintenance cost, licensing and migration paths. Reassess dated baselines at architecture and release gates against expected delivery horizon; do not lock to today's versions indefinitely. Prefer stable modern standards and modular adoption of emerging capabilities. Do not require speculative future hardware or impose artificial age cutoffs. Preserve responsive baseline on modern low-end devices; scale optional workloads by capability and budget. Compatibility with old devices is incidental unless explicitly justified. Existing user configuration/data migration and versioned public contracts are separate from legacy hardware support and remain important.

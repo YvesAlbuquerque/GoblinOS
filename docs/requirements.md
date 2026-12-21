@@ -9,3 +9,5 @@ Owner refinement: GoblinOS is designed for human–AI collaboration from incepti
 Accepted direction: include mobile and TV platform adapters. Support touch, remote/D-pad, gamepad, voice, responsive layouts, device pairing and capability-aware cross-device commands. Native shell replacement is not assumed on restricted platforms.
 
 Accepted direction: target contemporary and future devices, not very old hardware or technologies. Low overhead is for preserving resources for gaming, creation and AI. Exact minimum versions and feature tiers remain pending M0 evidence.
+
+Foundational pillar — Technology Forward (Accepted direction): target a solution of choice for the future, across contemporary low-end, mainstream and high-end devices. Select technologies by contribution to product goals and expected delivery horizon; do not constrain architecture for obsolete technology. Modern low-end is in scope; legacy is not a priority. No mandatory high-end GPU/NPU. See hardware-policy.md.

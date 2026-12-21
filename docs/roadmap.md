@@ -3,7 +3,7 @@
 Status: Proposed delivery plan; project Documented. No milestone is claimed complete. Owner-approved direction: AI-native, performance-first, configurable, extensible, multi-monitor, desktop/mobile/TV architecture, creator/gamer focus. Windows/Linux desktop MVP first is a proposed delivery priority, not a restriction on architecture. No calendar commitments.
 
 ## Delivery rules
-M0 is the next work. Dependencies are gates, not dates; parallel research is encouraged. AI contracts, platform portability, security, accessibility and performance are cross-cutting from M0. Every gate requires reproducible evidence and recorded limitations; no implementation status inferred from documentation. Do not create empty crates or select dependencies before evidence. Release and shell replacement require owner approval.
+M0 is the next work. Dependencies are gates, not dates; parallel research is encouraged. AI contracts, Technology Forward, platform portability, security, accessibility and performance are cross-cutting from M0. Every gate requires reproducible evidence and recorded limitations; no implementation status inferred from documentation. Do not create empty crates or select dependencies before evidence. Release and shell replacement require owner approval.
 
 ## M0 — Research & decisions
 
@@ -96,4 +96,6 @@ Desktop MVP candidate M1–M5; M6 public alpha adds one optional real AI integra
 See [M0 research backlog](m0-backlog.md). Later milestones should be decomposed after preceding evidence gates. Track implementation in issues/PRs when created; this document is the roadmap, not proof of execution.
 
 ## Modern hardware delivery policy
-M0 must establish a dated minimum-support matrix, representative device tiers and modern API baseline; no legacy-only backend commitment. M1 implements capability detection and explicit unsupported-feature behavior. M2–M5 validate modern integrated/discrete GPU and resource tiers; M7 validates contemporary mobile/TV devices and lifecycle. M6 release notes declare tested versions and exclusions. M8 remains optional. See [hardware policy](hardware-policy.md).
+M0 must establish a dated minimum-support matrix, representative modern low-end/mainstream/high-end device tiers, expected delivery horizon and modern API baseline; no legacy-only backend commitment. M1 implements capability detection and explicit unsupported-feature behavior. M2–M5 validate modern integrated/discrete GPU and resource tiers; M7 validates contemporary mobile/TV devices and lifecycle. M6 release notes declare tested versions and exclusions. M8 remains optional. See [hardware policy](hardware-policy.md).
+
+Reassess technology baselines at M1 architecture decisions, M6 alpha and each M7 platform release; validate modern low-end separately from legacy exclusions. No milestone dates or future hardware assumptions are implied.

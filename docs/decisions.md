@@ -10,3 +10,5 @@ ADR template: context; options; evidence (pinned versions and measured results);
 2026-12-21 roadmap consolidation (Proposed): retain M0–M6 and optional M8, split M7 into distributed/web (A), mobile/tablet (B), TV (C), advanced AI (D). Desktop-first delivery priority remains proposed; no dates, SDKs or milestone completion claimed.
 
 2026-12-21 owner refinement (Accepted direction): target contemporary and future devices, not very old hardware or technology; legacy compatibility is not a priority. Proposed modern OS/API/64-bit baseline and explicit support matrix; exact minimum versions, device tiers and exceptions pending M0 validation and owner approval.
+
+2026-12-21 owner confirmation (Accepted direction): Technology Forward is a foundational pillar. GoblinOS is intended as a future-facing solution over a long development horizon; use the best technology for its goals without being constrained by obsolete technology. Contemporary low-end, mainstream and high-end are in scope. Exact baseline, APIs and delivery timing remain pending evidence. Pillar name is a documentation label.

@@ -25,3 +25,5 @@ Delivery sequencing is consolidated in [roadmap](roadmap.md): shared device-awar
 
 ## Modern hardware policy
 Prefer modern OS APIs, 64-bit targets and contemporary GPU/AI acceleration where measured beneficial. Capability discovery separates required baseline from optional features (HDR, ray tracing, NPU, etc.). Avoid legacy-only backends; no mandatory dedicated GPU or NPU without evidence. See [hardware policy](hardware-policy.md).
+
+Technology Forward is a cross-cutting architectural pillar: isolate replaceable backends and versioned contracts, choose modern APIs by demonstrated benefit, scale workloads to modern low-end through high-end capability tiers, and avoid legacy-only complexity. Revisit baseline at delivery gates; preserve configuration/data migration independently of hardware policy.

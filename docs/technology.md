@@ -15,3 +15,5 @@ AI-native research: evaluate MCP as optional adapter over internal typed contrac
 Mobile/TV candidates: Android SDK/Kotlin, iOS/iPadOS/tvOS SDK/Swift, Rust FFI, Slint/Iced/Qt/Tauri platform support to be verified, web/PWA where supported, Tizen/webOS web SDKs. Audit store policies, lifecycle, input, media codecs, GPU and distribution before selecting. No framework parity assumed.
 
 Modern-first selection: prefer maintained contemporary APIs and native 64-bit toolchains. Vulkan/D3D12/Metal/WebGPU are candidates by platform; do not require legacy-only graphics backends. Evaluate framework transitive backends, actual device coverage, power and performance before adoption. X11 is not a dedicated support priority; any incidental compatibility must not impose material maintenance burden.
+
+Technology Forward selection gate: compare candidates against expected delivery horizon, maturity, ecosystem trajectory, measured goal fit, modern low-end coverage, maintenance burden and migration path. Neither novelty nor broad legacy coverage is sufficient justification. Re-evaluate dated decisions when evidence changes; no speculative future hardware dependency.

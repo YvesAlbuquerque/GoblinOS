@@ -10,3 +10,5 @@ Mobile: battery, thermal limits, lifecycle suspension, touch, orientation, safe 
 M0 investigate portability and restrictions; M1 design capability contracts; M2 responsive input/layout contracts; M7 proposed companion vertical slices. Desktop MVP unchanged pending owner review. Candidate technologies in technology.md; no SDK selected.
 
 Modern-first target policy: Windows 11+, current Linux Wayland sessions, recent Android/iOS/iPadOS and TV platforms, modern browsers; x86-64/ARM64 candidates. Dedicated X11, 32-bit and obsolete OS support are not priorities. Exact minimum versions and exceptions require M0 evidence and approval. See [hardware policy](hardware-policy.md).
+
+Technology Forward applies across all device classes: contemporary low-end is a target, not a legacy exception. Reassess platform baselines against expected delivery horizon and vendor lifecycle; publish validated support, not aspirational parity.

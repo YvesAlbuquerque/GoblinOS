@@ -6,3 +6,5 @@ Suite: startup, 30-min idle, 1–4 displays, 1/10/50/100 widgets, rapid preview 
 AI performance: measure disabled-provider baseline, context assembly latency, command validation overhead, inference cold/warm latency, CPU/GPU/VRAM, network/token cost, cancellation and resource release. Gaming mode must be able to suspend optional inference; no always-on capture or model residency by default. Validate mock and real providers separately.
 
 Benchmark contemporary representative hardware tiers (including integrated graphics and mobile/TV thermal constraints), not obsolete devices. Compare CPU/GPU/NPU execution only where supported and beneficial; measure overhead, energy, latency and resource contention. Do not equate modern hardware with unlimited resources or mandatory high-end features.
+
+Include a contemporary low-end reference tier alongside mainstream and high-end. Establish responsive baseline budgets and optional workload scaling per tier; record actual hardware/API capabilities, not price or age alone. Avoid requiring high-end acceleration for core usability.
