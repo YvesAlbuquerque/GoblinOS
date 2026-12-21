@@ -1,0 +1,4 @@
+# Decision register
+2026-12-21 owner accepted direction: GoblinOS name, public repo, gamer/creator focus, extreme performance/lightness, beauty, widgets, easy customization/extensibility, cross-platform shell, multi-monitor extended functionality, instant 3D/image/audio previews. Prior conversation establishes AI/voice and web companion vision. One official Polite Goblin MVP skin, skin-ready architecture.
+Proposed: Rust-first, native-first, process split, platform contracts, M0–M8 roadmap, performance budgets, candidate libraries, optional integrations, MIT/Apache-2.0. Pending: license, UI framework, Linux reference compositor, IPC protocol, plugin sandbox, benchmark thresholds, distribution, trademark/asset rights. No implementation or validation implied.
+ADR template: context; options; evidence (pinned versions and measured results); decision/status; consequences; rollback; owner approval where required.

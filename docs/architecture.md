@@ -1,0 +1,16 @@
+# Architecture proposal
+Rust-first/native-first candidate; no permanent browser runtime requirement. Separate presentation, core, capabilities and platform adapters. Start with minimal vertical slice; split processes/crates only where evidence supports it.
+## Process model
+goblin-daemon: per-user lifecycle, commands, events, config, IPC. goblin-shell: UI, dock, widgets, surfaces. goblin-worker: cancellable preview/codecs/indexing/extensions, fault containment. goblin-connect: optional remote/AI. goblinctl: CLI. Authenticate local IPC (named pipes / Unix sockets); version contracts, bound queues, avoid blocking UI; process isolation alone is not sandboxing. Recover shell without losing daemon; preserve original desktop.
+## Platform contracts
+Display, Window, Workspace, Application, File, Search, Notification, Hardware, Audio, Input, Power, Shell, Credential providers. Windows Win32/COM/DWM/DXGI/PDH/WASAPI/DPAPI; Linux Wayland compositor protocols, D-Bus, XDG, PipeWire, sysfs/procfs, Secret Service; X11 candidate. Capability detection, not false parity: Wayland window control and layer-shell depend on compositor. Windows 11 and one Linux Wayland reference session proposed.
+## Displays
+Registry, surface lifecycle, layout, per-surface scheduler, profiles, routing, topology recovery. Render on demand; static/animated/interactive/media/gaming/hidden/remote policies. Share fonts/textures/pipelines only across compatible devices. Stable monitor identity with fallback; mixed DPI, refresh, HDR/SDR, orientation, hot-plug, multi-GPU. Remote displays later: authenticated state/event sync, local rendering; distinct from virtual monitors.
+## Preview
+Selection -> signature/MIME detection -> handler -> cache -> asynchronous decode -> progressive presentation -> release. Cancel stale requests, bound file sizes/decode resources, isolate risky parsers. Audio service independent of preview UI. 3D inspector not editor. Cross-monitor comparison and synchronized cameras.
+## Extensions
+Declarative widgets, data providers, scripted typed actions, preview workers, native out-of-process extensions, optional WASM, remote integrations, theme packages. Versioned manifests with permissions, resource limits, update cadence and lifecycle. No unstable Rust ABI as public plugin contract. TOML/GUI/CLI share schema; profiles exportable. Semantic tokens/components/layout/motion/assets/accessibility separate; one official skin at MVP.
+## AI
+Input -> deterministic or optional AI intent resolution -> typed command router -> validation/permission/confirmation -> local action/plugin/remote provider. No privileged AI bypass. Optional local STT/TTS/LLM and provider-neutral adapters. No mandatory network or private services.
+## Target layout (not scaffolded)
+Cargo workspace apps/daemon,shell,worker,ctl; crates/core,protocol,platform,platform-windows,platform-linux,display,render,preview,media,widgets,plugin-sdk,config,search as justified; extensions/, themes/, tests/fixtures, benchmarks/, docs/, tools/xtask, optional web app. Do not create empty crates. Shared UI contracts do not imply identical native/web implementation.
