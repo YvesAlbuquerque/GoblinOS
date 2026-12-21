@@ -6,3 +6,5 @@ Every new capability must consider machine discovery, authorized observation, ty
 Platform contracts must account for mobile and TV from inception; do not assume desktop input, unrestricted OS access or permanent background execution. See docs/platforms.md.
 
 Use docs/roadmap.md as the consolidated delivery sequence and docs/m0-backlog.md for initial research tasks. M7A–D are separate distributed, mobile, TV and advanced AI tracks; do not defer foundational contracts. Record evidence before changing milestone status.
+
+Follow docs/hardware-policy.md. Do not add legacy-only backends or compatibility shims without evidence and owner approval. Preserve capability detection, accessibility and graceful degradation on supported modern devices.

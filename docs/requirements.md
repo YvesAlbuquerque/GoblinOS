@@ -7,3 +7,5 @@ Gaming: suspend optional work, no invasive hooks, measure actual frame-time impa
 Owner refinement: GoblinOS is designed for human–AI collaboration from inception. AI-native contracts are foundational even when inference is disabled. Support authorized machine-readable state, capability discovery, typed commands, events, structured results, multimodal context and optional specialist models. No mandatory always-on inference.
 
 Accepted direction: include mobile and TV platform adapters. Support touch, remote/D-pad, gamepad, voice, responsive layouts, device pairing and capability-aware cross-device commands. Native shell replacement is not assumed on restricted platforms.
+
+Accepted direction: target contemporary and future devices, not very old hardware or technologies. Low overhead is for preserving resources for gaming, creation and AI. Exact minimum versions and feature tiers remain pending M0 evidence.

@@ -8,3 +8,5 @@ Separate OS adapters from device-class presentation profiles. Share versioned ca
 Mobile: battery, thermal limits, lifecycle suspension, touch, orientation, safe areas, permissions and store restrictions. TV: focus navigation, readable ten-foot layouts, overscan/safe areas, remote input, HDR/media capabilities and constrained hardware. No assumed background execution or unrestricted filesystem/window access. Validate on real devices; emulators alone insufficient.
 
 M0 investigate portability and restrictions; M1 design capability contracts; M2 responsive input/layout contracts; M7 proposed companion vertical slices. Desktop MVP unchanged pending owner review. Candidate technologies in technology.md; no SDK selected.
+
+Modern-first target policy: Windows 11+, current Linux Wayland sessions, recent Android/iOS/iPadOS and TV platforms, modern browsers; x86-64/ARM64 candidates. Dedicated X11, 32-bit and obsolete OS support are not priorities. Exact minimum versions and exceptions require M0 evidence and approval. See [hardware policy](hardware-policy.md).

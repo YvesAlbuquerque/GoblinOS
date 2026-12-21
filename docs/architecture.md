@@ -22,3 +22,6 @@ Semantic interaction is cross-cutting: human UI, CLI, automation and agents use 
 Extend platform abstraction to Android, iOS/iPadOS and TV families (Android/Google TV, tvOS, Tizen, webOS candidates). Separate device class, OS capabilities and presentation/input profiles. Shared semantic contracts, local rendering and authenticated remote capabilities; no assumption of desktop-equivalent privileges. See [platform strategy](platforms.md).
 
 Delivery sequencing is consolidated in [roadmap](roadmap.md): shared device-aware and AI-native contracts in M1, desktop surfaces in M2, distributed foundation in M7A, mobile/tablet in M7B, TV in M7C, advanced AI in M7D. These are proposed delivery gates, not implemented modules.
+
+## Modern hardware policy
+Prefer modern OS APIs, 64-bit targets and contemporary GPU/AI acceleration where measured beneficial. Capability discovery separates required baseline from optional features (HDR, ray tracing, NPU, etc.). Avoid legacy-only backends; no mandatory dedicated GPU or NPU without evidence. See [hardware policy](hardware-policy.md).

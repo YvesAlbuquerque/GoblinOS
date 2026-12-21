@@ -28,3 +28,5 @@ The core must work offline without private repositories, AI providers or commerc
 AI-native is a foundational design requirement, not a late chatbot feature. See [AI-native architecture](docs/ai-native.md).
 
 Mobile (Android/iOS and tablets) and TV are explicit architectural targets alongside desktop and web. See [platform strategy](docs/platforms.md).
+
+Modern-hardware-first: target contemporary and future devices; low overhead preserves resources for creation, gaming and AI rather than promising legacy compatibility. See [hardware and compatibility policy](docs/hardware-policy.md).

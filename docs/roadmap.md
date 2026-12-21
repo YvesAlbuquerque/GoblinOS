@@ -94,3 +94,6 @@ Desktop MVP candidate M1–M5; M6 public alpha adds one optional real AI integra
 
 ## Work breakdown
 See [M0 research backlog](m0-backlog.md). Later milestones should be decomposed after preceding evidence gates. Track implementation in issues/PRs when created; this document is the roadmap, not proof of execution.
+
+## Modern hardware delivery policy
+M0 must establish a dated minimum-support matrix, representative device tiers and modern API baseline; no legacy-only backend commitment. M1 implements capability detection and explicit unsupported-feature behavior. M2–M5 validate modern integrated/discrete GPU and resource tiers; M7 validates contemporary mobile/TV devices and lifecycle. M6 release notes declare tested versions and exclusions. M8 remains optional. See [hardware policy](hardware-policy.md).

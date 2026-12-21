@@ -18,3 +18,6 @@ Proposed tasks; no GitHub issues or research execution implied. P0 blocks archit
 | R12 | P1 | Distributed experience | Pairing, local rendering/state sync, mobile/TV focus and touch prototypes; no streaming assumption |
 | R13 | P1 | AI development workflow | Agent task contracts, review gates, reproducible benchmark artifacts and CI strategy; no autonomous release |
 | R14 | P0 | Decision synthesis | Depends on R01–R09; compare evidence, unresolved risks, ADRs and owner approval before M1 |
+
+## Modern hardware refinement
+R01–R04: compare current OS/API support and maintenance costs; exclude legacy-only requirements unless justified. R05/R08: test contemporary representative hardware tiers, including integrated graphics and mixed displays. R06: assess optional CPU/GPU/NPU acceleration. R09: audit dependencies that impose legacy backends. R14: require dated support matrix, minimum OS/API/architecture proposals, optional feature tiers, exclusions and owner approval. No exact minimum versions selected yet.
